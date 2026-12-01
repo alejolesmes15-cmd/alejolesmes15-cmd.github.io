@@ -1,1 +1,1 @@
-![Description of image](/assets/images/preview.png)
+![Inicio](/assets/images/preview.png)
