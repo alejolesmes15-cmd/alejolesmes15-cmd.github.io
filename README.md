@@ -1,1 +1,1 @@
-![Inicio](/assets/images/Inicio.jpeg)
+![Inicio](/assets/Inicio.jpeg)
