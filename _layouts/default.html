@@ -1,24 +1,6 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <style>
-      .gfg {
-            position: relative;
-            width: 100vw;
-            text-align: center;
-        }
-
-        .text-container {
-            position: absolute;
-            color: rgb(75, 120, 150);
-            left: 25%;
-            top: 45%;
-            transform: translate(-50%, -50%);
-            background-color: rgba(41, 41, 41, 0);
-            text-align: left;
-            font-size: 16px;
-        }
-    </style>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>NatJol</title>
@@ -35,14 +17,15 @@
     <div class="wrapper">
       <header>
         <div class="gfg">
-          <img src="assets/Inicio.jpeg"
-            style="width: 100vw; object-fit: cover; height: 100vh;">
+          <img src="assets/Inicio.jpg" class="gfg-img">
           <div class="text-container">
-          <h1 font-size=3em>NatJol</h1>
-          <p>
-            Proyecto hecho<br>
-            por un estudiante<br>
-            para el uso de el y un amigo</p>
+            <h1 font-size=3em>NatJol</h1>
+            <p>
+              Proyecto hecho<br>
+              por un estudiante<br>
+              para el uso de el y un amigo
+            </p>
+          </div>
         </div>
     </div>
         {% if site.logo %}
