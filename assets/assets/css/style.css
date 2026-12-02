@@ -11,8 +11,8 @@ body {
 .gfg{
   position:relative;
   color: rgb(75, 120, 150);
-  left: 25%;
-  top: 45%;
+  left: 0%;
+  top: 0%;
   transform: translate(0%, 0%);
   background-color: rgba(41, 41, 41, 0);
   text-align: left;
