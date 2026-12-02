@@ -27,5 +27,5 @@ body {
 
 .text-container{
   position: absolute;
-  transform: translate(50%, -200%);
+  transform: translate(50%, -400%);
 }
