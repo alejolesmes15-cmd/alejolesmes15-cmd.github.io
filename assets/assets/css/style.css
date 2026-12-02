@@ -1,0 +1,22 @@
+@import "{{ site.theme}}";
+
+.gfg{
+  position:relative;
+  color: rgb(75, 120, 150);
+  left: 25%;
+  top: 45%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(41, 41, 41, 0);
+  text-align: left;
+  font-size: 16px;
+}
+
+.gfg-img{
+  width:100vw;
+  height:auto;
+  display:block;
+}
+
+.text-container{
+  position: absolute;
+}
