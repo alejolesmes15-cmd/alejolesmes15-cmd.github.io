@@ -1,6 +1,25 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
+    <style>
+      .gfg {
+            position: relative;
+            width: 100%;
+            text-align: center;
+        }
+
+        .text-container {
+            position: absolute;
+            color: rgb(255, 255, 255);
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(41, 41, 41, 0.8);
+            padding: 0.5rem;
+            text-align: center;
+            font-size: 16px;
+        }
+    </style>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,8 +35,16 @@
     <div class="wrapper">
       <header>
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-        <img src="assets/Inicio.jpeg" draggable="false" with="100%">
-
+          <div class="gfg">
+            <img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20190710102234/download3.png" 
+              style="width: 50%; height: 60vh;">
+            <div class="text-container">
+            <h3>NatJol</h3>
+            <p>Proyecto hecho</p>
+            <p>por un estudiante</p>
+            <p>para el uso de el y un amigo</p>
+        </div>
+    </div>
         {% if site.logo %}
           <img src="{{site.logo | relative_url}}" alt="Logo" />
         {% endif %}
@@ -25,7 +52,7 @@
         <p>{{ site.description | default: site.github.project_tagline }}</p>
 
         {% if site.show_downloads %}
-        <ul class="downloads" draggable="false" with="1080" height="360">
+        <ul class="downloads">
           <li><a href="{{ site.github.zip_url }}">Download <strong>ZIP File</strong></a></li>
           <li><a href="{{ site.github.tar_url }}">Download <strong>TAR Ball</strong></a></li>
           <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
