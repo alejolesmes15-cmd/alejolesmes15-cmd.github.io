@@ -10,14 +10,14 @@
 
         .text-container {
             position: absolute;
-            color: rgb(255, 255, 255);
+            color: rgb(58, 104, 148);
             left: 30%;
             top: 50%;
             transform: translate(-50%, -50%);
             background-color: rgba(41, 41, 41, 0.8);
-            padding: 0.5rem;
+            padding: 1rem;
             text-align: center;
-            font-size: 16px;
+            font-size: 32px;
         }
     </style>
     <meta charset="UTF-8">
@@ -34,14 +34,13 @@
   <body>
     <div class="wrapper">
       <header>
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title | NatJol }}</a></h1>
-          <div class="gfg">
-            <img src="assets/Inicio.jpeg" style="width: 300%; height: 60vh;">
-            <div class="text-container">
-            <h3>NatJol</h3>
-            <p>Proyecto hecho</p>
-            <p>por un estudiante</p>
-            <p>para el uso de el y un amigo</p>
+        <div class="gfg">
+          <img src="assets/Inicio.jpeg" style="width: 100wh; height: 100vh;">
+          <div class="text-container">
+          <h3>NatJol</h3>
+          <p>Proyecto hecho</p>
+          <p>por un estudiante</p>
+          <p>para el uso de el y un amigo</p>
         </div>
     </div>
         {% if site.logo %}
